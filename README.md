@@ -8,29 +8,15 @@ A taskbar and app menu for Windows 11 with a Cinnamon (Linux) feel: your open ap
 
 ## Download
 
-**Latest version: v1.11** (Nov 14, 2026)
+**Latest version: v1.12** (Nov 28, 2026)
 
-- [WinRunner_v1.11_no-install.zip](https://github.com/codenomics/WinRunner/releases/download/v1.11/WinRunner_v1.11_no-install.zip) - 210 KB
-- [WinRunner_v1.11_Setup.exe](https://github.com/codenomics/WinRunner/releases/download/v1.11/WinRunner_v1.11_Setup.exe) - 243 KB
-- [WinRunner_v1.11_source.zip](https://github.com/codenomics/WinRunner/releases/download/v1.11/WinRunner_v1.11_source.zip) - 185 KB
+- [WinRunner_v1.12_no-install.zip](https://github.com/codenomics/WinRunner/releases/download/v1.12/WinRunner_v1.12_no-install.zip) - 212 KB
+- [WinRunner_v1.12_Setup.exe](https://github.com/codenomics/WinRunner/releases/download/v1.12/WinRunner_v1.12_Setup.exe) - 244 KB
+- [WinRunner_v1.12_source.zip](https://github.com/codenomics/WinRunner/releases/download/v1.12/WinRunner_v1.12_source.zip) - 187 KB
 
-What's new in v1.11:
+What's new in v1.12:
 
-- New: right-click a plugin on the bar for its own settings (the Spotify player's width and buttons moved there from Settings -> Widgets)
-- New: Volume and Network are now items of their own, so you can move them anywhere or take them off with Customize bars
-- New: the Network item shows the live download / upload speed (switch it off in Settings -> Widgets)
-- Changed: tray icons show on every bar you put the Tray icons item on (one bar or several); the monitor choice in Settings is gone
-- New: Launchers plugin: a row of app shortcuts; add a program or one of the apps open right now, and pick your own icon
-- New: PC meter plugin: CPU, memory and graphics card use, plus the graphics card temperature (NVIDIA cards)
-- New: Mic mute plugin: see if your microphone is live and mute it with one click
-- New: Ping plugin: ping time to an address you pick, with a colored dot when it gets slow or packets are lost
-- New: Weather plugin: temperature on the bar, the next few days with a click (weather data by Open-Meteo.com)
-- New: Clipboard history plugin: the last things you copied, click one to copy it again
-- New: Notes & timer plugin: a quick notepad, a countdown timer and a stopwatch
-- Fixed: web apps (like ones made with WebRunner) added from the open apps now get their own name and icon and open again
-- Fixed: windows that opened with their title bar hidden under a top bar now move down below it
-- Fixed: dragging a maximized browser window down by its title bar no longer pulls a tab off into a new window
-- Fixed: pop-ups from items at the edge of a monitor no longer spill onto the next monitor
+- Fixed: programs started from WinRunner (the menu, pinned apps, launchers) now get your current Windows environment variables, so a setting changed while WinRunner was running (like one a game tool sets) works right away
 
 Older versions are on the [Releases page](https://github.com/codenomics/WinRunner/releases).
 
